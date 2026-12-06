@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高鐵乘客貼文趨勢儀表板</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#17202a;--muted:#667085;--border:#d9dee7;--accent:#0b6bcb;--complaint:#d64545;--praise:#1f9d63;--neutral:#7a8794;--question:#b7791f}
+[data-theme="dark"]{--bg:#0f141b;--card:#171f2a;--text:#edf2f7;--muted:#a7b3c2;--border:#2b3747;--accent:#62a8ff;--complaint:#ff7b72;--praise:#4ade80;--neutral:#a7b3c2;--question:#fbbf24}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}.top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:26px;margin:0 0 6px}.sub{color:var(--muted);font-size:14px;line-height:1.5}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+select,input,button{font:inherit;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);padding:9px 11px}
+button{cursor:pointer}button.active{border-color:var(--accent);color:var(--accent);font-weight:700}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px}.num{font-size:28px;font-weight:800}.lab{color:var(--muted);font-size:13px;margin-top:2px}
+.chart{display:grid;grid-template-columns:1fr 1fr;gap:12px}.bars{display:flex;align-items:flex-end;gap:3px;height:150px;border-bottom:1px solid var(--border);padding-top:10px}.barwrap{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}.bar{width:100%;max-width:18px;border-radius:4px 4px 0 0}.hour{font-size:10px;color:var(--muted);transform:rotate(-45deg);height:18px}.list{display:grid;gap:10px;margin-top:14px}.post{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px}.meta{color:var(--muted);font-size:13px;margin:4px 0 6px}.tag{font-weight:800}.complaint{color:var(--complaint)}.praise{color:var(--praise)}.neutral{color:var(--neutral)}.question{color:var(--question)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.empty{color:var(--muted);padding:18px;text-align:center}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.chart{grid-template-columns:1fr}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>高鐵乘客貼文趨勢儀表板</h1>
+      <div class="sub" id="updated">載入中…</div>
+      <div class="sub">資料來源：Threads 乘客原發文監測；只計原發文，不含官方貼文與回覆。</div>
+    </div>
+    <button id="themeBtn" type="button">夜間模式</button>
+  </div>
+
+  <div class="controls">
+    <select id="dateSelect" aria-label="選擇日期"></select>
+    <input id="keyword" type="search" placeholder="關鍵字或帳號" aria-label="關鍵字或帳號">
+    <button data-label="all" class="labelBtn active" type="button">全部</button>
+    <button data-label="抱怨" class="labelBtn" type="button">抱怨</button>
+    <button data-label="稱讚" class="labelBtn" type="button">稱讚</button>
+    <button data-label="中性分享" class="labelBtn" type="button">中性分享</button>
+    <button data-label="詢問求助" class="labelBtn" type="button">詢問求助</button>
+  </div>
+
+  <div class="grid" id="stats"></div>
+
+  <div class="chart">
+    <section class="card"><h2>抱怨（逐時）</h2><div class="bars" id="complaintChart"></div></section>
+    <section class="card"><h2>稱讚（逐時）</h2><div class="bars" id="praiseChart"></div></section>
+  </div>
+
+  <div class="sub" id="resultLine" style="margin-top:14px"></div>
+  <div class="list" id="list"></div>
+</div>
+<script>
+const state={date:null,label:'all',keyword:''};
+let posts=[];
+const fmtDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
+const fmtTime=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+const fmtHour=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',hour12:false});
+function taipeiDate(iso){return fmtDate.format(new Date(iso));}
+function taipeiHour(iso){return Number(fmtHour.format(new Date(iso)));}
+function labelClass(label){return {'抱怨':'complaint','稱讚':'praise','中性分享':'neutral','詢問求助':'question'}[label]||'neutral';}
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('thsr-theme',t);document.getElementById('themeBtn').textContent=t==='dark'?'日間模式':'夜間模式';}
+setTheme(localStorage.getItem('thsr-theme')||'light');
+document.getElementById('themeBtn').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+function dayPosts(){return posts.filter(p=>taipeiDate(p.posted_at)===state.date);}
+function filtered(){const q=state.keyword.trim().toLowerCase();return dayPosts().filter(p=>(state.label==='all'||p.label===state.label)&&(!q||p.username.toLowerCase().includes(q)||p.summary.toLowerCase().includes(q))).sort((a,b)=>new Date(b.posted_at)-new Date(a.posted_at));}
+function renderStats(){const d=dayPosts();const counts={'抱怨':0,'稱讚':0,'中性分享':0,'詢問求助':0};d.forEach(p=>counts[p.label]++);const cards=[['總計',d.length],['抱怨',counts['抱怨']],['稱讚',counts['稱讚']],['中性分享',counts['中性分享']],['詢問求助',counts['詢問求助']]];document.getElementById('stats').innerHTML=cards.map(([l,n])=>`<div class="card"><div class="num">${n}</div><div class="lab">${l}</div></div>`).join('');}
+function renderChart(id,label,color){const hours=Array(24).fill(0);dayPosts().filter(p=>p.label===label).forEach(p=>hours[taipeiHour(p.posted_at)]++);const max=Math.max(1,...hours);document.getElementById(id).innerHTML=hours.map((n,h)=>`<div class="barwrap" title="${String(h).padStart(2,'0')}:00 ${n} 則"><div class="bar" style="height:${Math.max(3,n/max*120)}px;background:${color}"></div><div class="hour">${h}</div></div>`).join('');}
+function render(){renderStats();renderChart('complaintChart','抱怨','var(--complaint)');renderChart('praiseChart','稱讚','var(--praise)');const rows=filtered();document.getElementById('resultLine').textContent=`${state.date}：顯示 ${rows.length} 則`;document.getElementById('list').innerHTML=rows.length?rows.map(p=>`<article class="post"><span class="tag ${labelClass(p.label)}">[${p.label}]</span> <a href="${p.url}" target="_blank" rel="noopener">查看貼文</a><div class="meta">${fmtTime.format(new Date(p.posted_at))} · @${p.username}</div><div>${p.summary}</div></article>`).join(''):'<div class="card empty">此日期與篩選條件下沒有貼文。</div>';}
+fetch('data.json?v='+Date.now()).then(r=>r.json()).then(data=>{posts=data.posts||[];document.getElementById('updated').textContent='最後更新：'+data.updated_at+'（Asia/Taipei）';const dates=[...new Set(posts.map(p=>taipeiDate(p.posted_at)))].sort().reverse();state.date=dates[0];const sel=document.getElementById('dateSelect');sel.innerHTML=dates.map(d=>`<option value="${d}">${d}</option>`).join('');sel.value=state.date;sel.addEventListener('change',()=>{state.date=sel.value;render();});render();}).catch(()=>{document.getElementById('updated').textContent='資料載入失敗，請稍後重新整理。';});
+document.getElementById('keyword').addEventListener('input',e=>{state.keyword=e.target.value;render();});
+document.querySelectorAll('.labelBtn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.labelBtn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');state.label=btn.dataset.label;render();}));
+</script>
+</body>
+</html>
