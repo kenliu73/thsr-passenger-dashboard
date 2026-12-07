@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 17:12",
+ "updated_at": "2026-12-07 18:00",
  "posts": [
   {
    "label": "抱怨",
@@ -569,11 +569,25 @@
    "username": "ryliecc"
   },
   {
+   "label": "中性分享",
+   "posted_at": "2026-12-07T08:52:01Z",
+   "summary": "分享週日收假高鐵台中站自由座月台管制與加開北上全自由座列車，提醒週日北上要預留排隊時間。",
+   "url": "https://www.threads.com/@egtaichung/post/DgpCuq7EfEz",
+   "username": "egtaichung"
+  },
+  {
    "label": "稱讚",
    "posted_at": "2026-12-07T08:53:22Z",
    "summary": "乘客以中文發文感謝830車次列車長、商務車廂乘客與台北站站長協助，寵物籠破損導致小狗沿途吠叫，致歉並感謝鄰座外籍乘客一路安撫幫忙。",
    "url": "https://www.threads.com/@ryliecc/post/DgpC4h_kvfe",
    "username": "ryliecc"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-07T09:50:18Z",
+   "summary": "抱怨搭高鐵有人從第 7 車上車卻在第 8 車玄關排自由座，認為對乖乖排隊的人不公平。",
+   "url": "https://www.threads.com/@sprite_2506/post/DgpJZkKk2RH",
+   "username": "sprite_2506"
   }
  ]
 }
