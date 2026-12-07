@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 19:00",
+ "updated_at": "2026-12-07 20:00",
  "posts": [
   {
    "label": "抱怨",
@@ -583,11 +583,25 @@
    "username": "ryliecc"
   },
   {
+   "label": "詢問求助",
+   "posted_at": "2026-12-07T09:31:28Z",
+   "summary": "演唱會結束後想搭高鐵回台中，詢問 22:41 與 23:00 哪班車較合適或有無包車選擇。",
+   "url": "https://www.threads.com/@vvvvvvvvvvv1230/post/DgpHPnIk4r2",
+   "username": "vvvvvvvvvvv1230"
+  },
+  {
    "label": "抱怨",
    "posted_at": "2026-12-07T09:50:18Z",
    "summary": "抱怨搭高鐵有人從第 7 車上車卻在第 8 車玄關排自由座，認為對乖乖排隊的人不公平。",
    "url": "https://www.threads.com/@sprite_2506/post/DgpJZkKk2RH",
    "username": "sprite_2506"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-07T10:13:20Z",
+   "summary": "分享高鐵訂票與改票經驗，建議事先訂票，行程變動到櫃台可免費變更一次，APP 取消重訂會收手續費。",
+   "url": "https://www.threads.com/@jacy0626/post/DgpMCNGpY6F",
+   "username": "jacy0626"
   },
   {
    "label": "中性分享",
@@ -616,6 +630,13 @@
    "summary": "中午與主管北上出差搭錯方向列車，站務員告知可搭下班車自由座。",
    "url": "https://www.threads.com/@ting20171214/post/DgpRcpfnR90",
    "username": "ting20171214"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-07T11:23:19Z",
+   "summary": "在高鐵烏日基地旁見到台灣高鐵新車 N700ST TS01 本尊並拍照分享。",
+   "url": "https://www.threads.com/@chi_jun_xi/post/DgpUC1PGPkx",
+   "username": "chi_jun_xi"
   }
  ]
 }
