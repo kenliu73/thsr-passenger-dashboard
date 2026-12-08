@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 09:00",
+ "updated_at": "2026-12-08 10:00",
  "posts": [
   {
    "label": "抱怨",
@@ -730,6 +730,13 @@
    "username": "paulinehan5083"
   },
   {
+   "label": "抱怨",
+   "posted_at": "2026-12-07T23:44:15Z",
+   "summary": "抱怨超小超輕的行李箱佔用高鐵行李區。",
+   "url": "https://www.threads.com/@jjwu0000/post/Dgqo1iaI20R",
+   "username": "jjwu0000"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-08T00:40:35Z",
    "summary": "分享每週二在雲林站看到的景象（附照片）。（情緒不確定）",
@@ -756,6 +763,13 @@
    "summary": "分享搭高鐵自由座回程帶回的美食（附照片）。（情緒不確定）",
    "url": "https://www.threads.com/@liou.ann/post/DgqxOtnkicK",
    "username": "liou.ann"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-08T01:12:55Z",
+   "summary": "分享高鐵車上螢幕小改版。（情緒不確定）",
+   "url": "https://www.threads.com/@thect_36/post/Dgqy_AYEUWz",
+   "username": "thect_36"
   }
  ]
 }
