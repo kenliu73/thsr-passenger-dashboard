@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 11:18",
+ "updated_at": "2026-12-09 12:00",
  "posts": [
   {
    "label": "抱怨",
@@ -870,6 +870,13 @@
    "username": "jojo.tea.167"
   },
   {
+   "label": "詢問求助",
+   "posted_at": "2026-12-08T09:30:01Z",
+   "summary": "臨時需趕往高雄，詢問北車紅線轉高鐵月台的最快路線，以及左營站排班計程車與叫車的選擇與付款方式。",
+   "url": "https://www.threads.com/@min1m.c/post/Dgrr37OEn2a",
+   "username": "min1m.c"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-08T09:30:55Z",
    "summary": "提醒12月5日北車往左營列車自由座疑有人遺落耳機，已轉交左營站站務人員。",
@@ -1060,11 +1067,25 @@
    "username": "clay821223"
   },
   {
+   "label": "稱讚",
+   "posted_at": "2026-12-09T02:26:39Z",
+   "summary": "肯定高鐵站內指標、售票機與訂票系統導入中英日韓四語服務，認為有助國際旅客。",
+   "url": "https://www.threads.com/@williamlo.tw/post/DgtgN4RmMyf",
+   "username": "williamlo.tw"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-09T02:31:35Z",
    "summary": "從台北回新竹時發現高鐵新竹站候車月台門已啟用。",
    "url": "https://www.threads.com/@lisafiby/post/Dgtgx_-iRWo",
    "username": "lisafiby"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-09T02:50:38Z",
+   "summary": "抱怨高鐵查學生票不接受電子學生證，被要求補票並加收50%，質疑仍須實體正本。",
+   "url": "https://www.threads.com/@seaseeeeee/post/Dgti9gdoLqA",
+   "username": "seaseeeeee"
   }
  ]
 }
