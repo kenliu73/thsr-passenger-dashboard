@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 09:45",
+ "updated_at": "2026-12-09 10:00",
  "posts": [
   {
    "label": "抱怨",
@@ -905,6 +905,20 @@
    "username": "artemis.doll"
   },
   {
+   "label": "中性分享",
+   "posted_at": "2026-12-08T11:59:35Z",
+   "summary": "希望機捷直達車能增停桃園高鐵站，方便中南部旅客出國。",
+   "url": "https://www.threads.com/@st930107/post/Dgr8_Wkoxq7",
+   "username": "st930107"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-08T12:04:37Z",
+   "summary": "詢問從台中高鐵下車後九分鐘轉到新烏日火車站是否來得及。",
+   "url": "https://www.threads.com/@aran.llll/post/Dgr9kJjms66",
+   "username": "aran.llll"
+  },
+  {
    "label": "詢問求助",
    "posted_at": "2026-12-08T12:07:12Z",
    "summary": "詢問星期日17:00開唱的場次會不會唱到21:00，對回程高鐵班次很猶豫。",
@@ -1016,6 +1030,13 @@
    "summary": "抱怨竹北高鐵站星巴克兩次把椰奶做成檸檬，影響搭高鐵出差心情。",
    "url": "https://www.threads.com/@rubyc_rubyart/post/DgtVyxyE4u5",
    "username": "rubyc_rubyart"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-09T01:03:35Z",
+   "summary": "南下高鐵4號車廂座位旁都放了不明盒子，詢問那是什麼。",
+   "url": "https://www.threads.com/@leahhh_046/post/DgtWte0oyrX",
+   "username": "leahhh_046"
   }
  ]
 }
