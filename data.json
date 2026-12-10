@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 17:00",
+ "updated_at": "2026-12-10 18:00",
  "posts": [
   {
    "label": "抱怨",
@@ -1546,11 +1546,25 @@
    "category": "高鐵相關"
   },
   {
+   "label": "詢問求助",
+   "posted_at": "2026-12-10T03:18:40Z",
+   "summary": "詢問先前日本人在高鐵上丟垃圾的貼文是否都被刪除了。",
+   "url": "https://www.threads.com/@liang_212_/post/DgwK9yNEV2c",
+   "username": "liang_212_"
+  },
+  {
    "label": "抱怨",
    "posted_at": "2026-12-10T03:53:44Z",
    "summary": "同樣通勤時間搭高鐵比捷運累，自由座也不一定有位子。",
    "url": "https://www.threads.com/@lily65002000/post/DgwO-lmHwDK",
    "username": "lily65002000"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-10T04:18:42Z",
+   "summary": "詢問彰化人如何在清晨 6:30 抵達桃園機場趕 9:30 的飛機，指出高鐵沒那麼早開、開車又太累。",
+   "url": "https://www.threads.com/@196sss/post/DgwR1fXk3_F",
+   "username": "196sss"
   },
   {
    "label": "中性分享",
@@ -1593,6 +1607,13 @@
    "summary": "台北站有月台門、台中站卻沒有，認為候車旅客的安全不應有差異。",
    "url": "https://www.threads.com/@jackylone0329/post/DgwWPVsgWp6",
    "username": "jackylone0329"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-10T05:00:52Z",
+   "summary": "高鐵大型行李置放區改成雙層設計，帶攜車袋的單車族詢問自行車該放哪裡、請車友分享實際經驗。",
+   "url": "https://www.threads.com/@a_jie_ci/post/DgwWqRXklXM",
+   "username": "a_jie_ci"
   },
   {
    "label": "中性分享",
@@ -1677,6 +1698,20 @@
    "summary": "好奇詢問是否有人搭高鐵上下班通勤。",
    "url": "https://www.threads.com/@jim.huang0.0/post/Dgwus2An7wD",
    "username": "jim.huang0.0"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-10T09:56:55Z",
+   "summary": "認為高鐵便當完勝台鐵便當。",
+   "url": "https://www.threads.com/@clair_huang/post/Dgw4iqjEUIC",
+   "username": "clair_huang"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-10T09:57:10Z",
+   "summary": "詢問 1/10 看完演唱會後買幾點的高鐵票才來得及。",
+   "url": "https://www.threads.com/@yilei_0718/post/Dgw4kcyny97",
+   "username": "yilei_0718"
   }
  ]
 }
