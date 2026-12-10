@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 11:00",
+ "updated_at": "2026-12-10 12:00",
  "posts": [
   {
    "label": "抱怨",
@@ -1294,6 +1294,13 @@
   },
   {
    "label": "抱怨",
+   "posted_at": "2026-12-09T13:04:18Z",
+   "summary": "連續四天台北—新竹高鐵通勤，體感比內湖到關渡通勤疲憊20倍，佩服每天通勤高鐵的人、擔心自己哪天會累倒。",
+   "url": "https://www.threads.com/@vic.yeh/post/DgupMImE_sv",
+   "username": "vic.yeh"
+  },
+  {
+   "label": "抱怨",
    "posted_at": "2026-12-09T13:09:02Z",
    "summary": "分享一群日本學生在台灣高鐵留下大量垃圾，希望貼文擴散。",
    "url": "https://www.threads.com/@saitokugen/post/Dgupu6io2Gf",
@@ -1537,6 +1544,13 @@
    "url": "https://www.threads.com/@yinsi_hope/post/DgwIbVio9-v",
    "username": "yinsi_hope",
    "category": "高鐵相關"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-10T03:53:44Z",
+   "summary": "同樣通勤時間搭高鐵比捷運累，自由座也不一定有位子。",
+   "url": "https://www.threads.com/@lily65002000/post/DgwO-lmHwDK",
+   "username": "lily65002000"
   }
  ]
 }
