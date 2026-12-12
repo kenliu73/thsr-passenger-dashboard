@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 17:00",
+ "updated_at": "2026-12-12 18:00",
  "posts": [
   {
    "label": "抱怨",
@@ -2536,6 +2536,13 @@
    "username": "gmyanghansen"
   },
   {
+   "label": "詢問求助",
+   "posted_at": "2026-12-12T06:34:02Z",
+   "summary": "詢問新竹高鐵站目前狀況，請人回報。",
+   "url": "https://www.threads.com/@lilylee809/post/Dg1q6cakg35",
+   "username": "lilylee809"
+  },
+  {
    "label": "稱讚",
    "posted_at": "2026-12-12T06:46:14Z",
    "summary": "台灣高鐵初體驗，覺得很舒服。",
@@ -2611,6 +2618,27 @@
    "summary": "詢問高雄是否有可上三鐵、適合搭高鐵的寵物推車。",
    "url": "https://www.threads.com/@02._zyx/post/Dg17Lh5k0Ia",
    "username": "02._zyx"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-12T08:56:41Z",
+   "summary": "建議高鐵假日加開台北至新竹班次，指該路段假日人潮特別多。",
+   "url": "https://www.threads.com/@lawyer_hsinchu/post/Dg17PLeESBO",
+   "username": "lawyer_hsinchu"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-12T09:40:39Z",
+   "summary": "聽說新竹高鐵站人潮爆滿，列出多場活動為可能原因，慶幸自己早出門。",
+   "url": "https://www.threads.com/@noah._.950330/post/Dg2ARRMEhX9",
+   "username": "noah._.950330"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-12T09:56:46Z",
+   "summary": "為拿喜餅跑到台中高鐵再轉往太平、霧峰，分享辛苦的一天。",
+   "url": "https://www.threads.com/@sara_shu/post/Dg2CHQtEYVm",
+   "username": "sara_shu"
   }
  ]
 }
