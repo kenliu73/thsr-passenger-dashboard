@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 13:00",
+ "updated_at": "2026-12-13 14:00",
  "posts": [
   {
    "label": "抱怨",
@@ -2725,6 +2725,13 @@
    "username": "riverme__fragrance"
   },
   {
+   "label": "中性分享",
+   "posted_at": "2026-12-12T10:59:50Z",
+   "summary": "分享坐高鐵遇到怪人，情緒不確定。",
+   "url": "https://www.threads.com/@samkuo90/post/Dg2JVPEEyUd",
+   "username": "samkuo90"
+  },
+  {
    "label": "詢問求助",
    "posted_at": "2026-12-12T11:00:13Z",
    "summary": "新加坡留學生首次來台獨旅，已買好城際高鐵與列車票，詢問行程安排與景點美食推薦。",
@@ -2984,11 +2991,25 @@
    "username": "sunny.huang.810"
   },
   {
+   "label": "詢問求助",
+   "posted_at": "2026-12-13T04:00:41Z",
+   "summary": "詢問高鐵餐車能否開放線上點餐，表示想點熱紅茶但不知道餐車服務人員在哪裡。",
+   "url": "https://www.threads.com/@jhnuneo_wltjdjs/post/Dg3-KGEkQs3",
+   "username": "jhnuneo_wltjdjs"
+  },
+  {
    "label": "稱讚",
    "posted_at": "2026-12-13T04:19:12Z",
    "summary": "在高鐵左營站周式蝦卷收到陌生乘客送的飄帶小禮，吃完準備北上，上車後仍感動並表達感謝。",
    "url": "https://www.threads.com/@yen_agape/post/Dg4ARu3lQyw",
    "username": "yen_agape"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-13T05:58:25Z",
+   "summary": "詢問今晚高鐵新竹站北上是否實施人潮管制，擔心下班被卡在閘門外回不了家。",
+   "url": "https://www.threads.com/@hikariwu/post/Dg4LobTkz35",
+   "username": "hikariwu"
   }
  ]
 }
