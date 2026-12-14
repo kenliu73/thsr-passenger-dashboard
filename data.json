@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 12:00",
+ "updated_at": "2026-12-14 16:00",
  "posts": [
   {
    "label": "抱怨",
@@ -3564,10 +3564,39 @@
   },
   {
    "label": "詢問求助",
+   "posted_at": "2026-12-14T03:43:22Z",
+   "summary": "詢問多場台北演唱會結束後，回程往台中的高鐵大概要買幾點的班次。",
+   "url": "https://www.threads.com/@flower04061988/post/Dg6g-KcFXrL",
+   "username": "flower04061988"
+  },
+  {
+   "label": "詢問求助",
    "posted_at": "2026-12-14T03:56:19Z",
    "summary": "分享目前只有一站有的月台門照片，詢問大家是哪一站。",
    "url": "https://www.threads.com/@k53.59/post/Dg6ic_jgNNZ",
    "username": "k53.59"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-14T06:12:41Z",
+   "summary": "行程被迫取消需處理退訂，慶幸高鐵票還沒有開賣、不用一併取消。",
+   "url": "https://www.threads.com/@lisa_huang_1006/post/Dg6yDxOAFJN",
+   "username": "lisa_huang_1006"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-14T06:30:30Z",
+   "summary": "比較台鐵便當，覺得台北車站買到的比台南高鐵站那邊賣的好吃。",
+   "url": "https://www.threads.com/@lemoncaiii33/post/Dg60GVDAOJN",
+   "username": "lemoncaiii33",
+   "category": "高鐵相關"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-14T06:40:17Z",
+   "summary": "發現高鐵台中站告示多了韓文，詢問有人知道為什麼。",
+   "url": "https://www.threads.com/@kuo_heng_chi/post/Dg61N7uE4BS",
+   "username": "kuo_heng_chi"
   }
  ]
 }
