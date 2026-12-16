@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 18:00",
+ "updated_at": "2026-12-16 19:00",
  "posts": [
   {
    "label": "抱怨",
@@ -4166,11 +4166,32 @@
    "username": "bigshark228"
   },
   {
+   "label": "中性分享",
+   "posted_at": "2026-12-16T08:57:25Z",
+   "summary": "分享照片戲稱高鐵是運鈔車，情緒不確定。",
+   "url": "https://www.threads.com/@thecaroltw/post/DhAOgERk-DT",
+   "username": "thecaroltw"
+  },
+  {
    "label": "稱讚",
    "posted_at": "2026-12-16T09:49:36Z",
    "summary": "從台大竹北生醫回家，覺得新竹高鐵站很不錯、吃的很多，但好像桃園高鐵好一點。",
    "url": "https://www.threads.com/@fan_fangfang/post/DhAUePemHcy",
    "username": "fan_fangfang"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-16T10:50:13Z",
+   "summary": "第一次搶連假車票，回程高鐵商務艙與一般座位都搶不到，自由座還一直被系統踢出來。",
+   "url": "https://www.threads.com/@tang_xi1210/post/DhAbaPNk9DH",
+   "username": "tang_xi1210"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-16T10:55:25Z",
+   "summary": "在板橋高鐵站南下月台12車廂附近遺失一張自由座車票，上車後才發現，詢問是否有人看到。",
+   "url": "https://www.threads.com/@_zy.126_/post/DhAcAXAGFgQ",
+   "username": "_zy.126_"
   }
  ]
 }
