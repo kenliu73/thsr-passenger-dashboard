@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 20:00",
+ "updated_at": "2026-12-18 21:00",
  "posts": [
   {
    "label": "詢問求助",
@@ -719,6 +719,13 @@
    "username": "wata80001"
   },
   {
+   "label": "中性分享",
+   "posted_at": "2026-12-18T10:09:02Z",
+   "summary": "分享週五晚間板橋高鐵站自由座分流，感覺人潮有被疏散。",
+   "url": "https://www.threads.com/@ivan2232008/post/DhFgSYMpF8H",
+   "username": "ivan2232008"
+  },
+  {
    "label": "抱怨",
    "posted_at": "2026-12-18T10:25:35Z",
    "summary": "抱怨高鐵南下0663次自由座10號車廂有乘客手機鈴聲不斷、吵得受不了。",
@@ -747,11 +754,25 @@
    "username": "nicoleyyyu"
   },
   {
+   "label": "稱讚",
+   "posted_at": "2026-12-18T11:36:12Z",
+   "summary": "稱讚今日加開列車並增加自由座車廂，1547次自由座乘車舒適、動線順暢。",
+   "url": "https://www.threads.com/@juoweiwu/post/DhFqQ3Vkbyy",
+   "username": "juoweiwu"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-18T12:18:41Z",
    "summary": "分享自己與陳千同時抵達雲林，一人在高鐵站、一人在火車站。",
    "url": "https://www.threads.com/@www___enfp/post/DhFvH_eEjpz",
    "username": "www___enfp"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-18T12:52:24Z",
+   "summary": "從日月潭經高鐵台中站搭車回台北途中遺失 AirPods 充電盒，徵求撿到的人聯絡。",
+   "url": "https://www.threads.com/@broccolluna/post/DhFy-4rmF2M",
+   "username": "broccolluna"
   }
  ]
 }
