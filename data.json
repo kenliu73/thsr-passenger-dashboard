@@ -1,258 +1,6 @@
 {
- "updated_at": "2026-12-18 21:00",
+ "updated_at": "2026-12-19 09:00",
  "posts": [
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-15T17:48:31Z",
-   "summary": "詢問現在高鐵自由座是否真的會限制人數，擔心聖誕節回家受影響。",
-   "url": "https://www.threads.com/@ting_950108/post/Dg-mfGnk9J2",
-   "username": "ting_950108"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-15T18:03:17Z",
-   "summary": "尋找1/30蔡依林演唱會同行夥伴，想揪屏東、高雄出發當日來回包車團，擔心散場後搭不到末班高鐵。",
-   "url": "https://www.threads.com/@shiny_nnniii/post/Dg-oLPFBGnW",
-   "username": "shiny_nnniii"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T18:26:18Z",
-   "summary": "分享演唱會散場後從台中高鐵站走到捷運站的路上收到好多紙花，感謝好心的台中五迷朋友。",
-   "url": "https://www.threads.com/@gh85331/post/Dg-qz2yEhVQ",
-   "username": "gh85331"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T19:25:55Z",
-   "summary": "紀錄下班直衝高鐵站到台北大巨蛋看電影演唱會，結束後趕捷運到南港搭返鄉接駁，凌晨3:25抵達台南高鐵站，早上還要打卡上班。",
-   "url": "https://www.threads.com/@shaka_pepper/post/Dg-xoc_HyOO",
-   "username": "shaka_pepper"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T19:45:43Z",
-   "summary": "分享演唱會心得，說自己是臺中在地人卻在高鐵迷路、兩點半左右才回到家，體會外地人來台中聽演唱會的困難，希望捷運讓交通更方便。",
-   "url": "https://www.threads.com/@minnie1206927/post/Dg-z5dmE8I_",
-   "username": "minnie1206927"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T20:09:37Z",
-   "summary": "說又要當特種兵，這次看完演唱會就衝高鐵回新竹。",
-   "url": "https://www.threads.com/@heart_07.24/post/Dg-2og8nUHR",
-   "username": "heart_07.24"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T20:36:44Z",
-   "summary": "分享五月天臺灣歌迷的追星故事，包括南部歌迷下班直衝台北大巨蛋、半夜回家再直接上班，以及台鐵、高鐵、捷運停運時改搭返鄉專車。",
-   "url": "https://www.threads.com/@hweijing9201/post/Dg-5vG9E1hN",
-   "username": "hweijing9201"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T22:36:14Z",
-   "summary": "分享2026-12-16嘉義高鐵站晨曦照片。",
-   "url": "https://www.threads.com/@bak147/post/Dg_HaZck8OQ",
-   "username": "bak147"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T23:45:58Z",
-   "summary": "清晨已在高鐵上，前往送別呂昱大哥，分享不捨與回憶。",
-   "url": "https://www.threads.com/@joycelin522/post/Dg_PZNUGL8p",
-   "username": "joycelin522"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-15T23:50:25Z",
-   "summary": "看到高鐵自由座討論有感，呼籲多一份體諒讓社會更溫暖。",
-   "url": "https://www.threads.com/@yambg52480/post/Dg_P5uaniX9",
-   "username": "yambg52480"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T00:15:03Z",
-   "summary": "錯過 THSR 買一送一優惠，發現促銷已結束感到難過。",
-   "url": "https://www.threads.com/@jehnamf/post/Dg_SuKKAR8p",
-   "username": "jehnamf"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T00:16:32Z",
-   "summary": "回家路程近6小時、下車還要轉客運，感嘆以後回家只有高鐵可選、實在太遠。",
-   "url": "https://www.threads.com/@chibichabarumirama777/post/Dg_S4-okvgS",
-   "username": "chibichabarumirama777"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T01:43:10Z",
-   "summary": "分享開往南港終點站的列車空空如也。",
-   "url": "https://www.threads.com/@leidianyu6/post/Dg_czmAjGG2",
-   "username": "leidianyu6"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:07:25Z",
-   "summary": "台鐵新豐段故障停駛，改搭高鐵經桃園轉機捷、捷運與公車，記錄清晨跨系統轉乘歷程。",
-   "url": "https://www.threads.com/@yachingart/post/Dg_flJQmG9D",
-   "username": "yachingart"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:14:59Z",
-   "summary": "在高鐵站感受台灣經濟的活力表現。",
-   "url": "https://www.threads.com/@hsiaoko/post/Dg_gcifjGi3",
-   "username": "hsiaoko"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:24:55Z",
-   "summary": "忘了買高鐵票，只好拼自由席。",
-   "url": "https://www.threads.com/@1eung_emily/post/Dg_hlV8E8od",
-   "username": "1eung_emily"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:32:27Z",
-   "summary": "半年後終於回台灣，回憶在美國最常開的 App 以前都是台灣高鐵。",
-   "url": "https://www.threads.com/@ching__0909/post/Dg_ici7I_Kv",
-   "username": "ching__0909"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T02:35:16Z",
-   "summary": "發現高鐵站廁所隔間非完全密閉，感到驚訝。",
-   "url": "https://www.threads.com/@mac.55_55/post/Dg_ixI_ksng",
-   "username": "mac.55_55"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:35:24Z",
-   "summary": "搭高鐵吃台鐵便當，圖個方便粗飽的傳統台灣味。",
-   "url": "https://www.threads.com/@benup/post/Dg_iyCik4le",
-   "username": "benup"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T02:39:49Z",
-   "summary": "在高鐵 116 車次上詢問同車網友是否要吃香蕉，請私訊。",
-   "url": "https://www.threads.com/@catinkh/post/Dg_jSfIk5r0",
-   "username": "catinkh"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T03:16:47Z",
-   "summary": "搭乘 813 車次 2 車，座位桌板傾斜歪掉、椅背需用力才能傾斜，詢問車上是否有報修 QR 碼。",
-   "url": "https://www.threads.com/@icer2693/post/Dg_nhMgkodT",
-   "username": "icer2693"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T03:54:44Z",
-   "summary": "在台中高鐵站出站後往一樓小客車下車區途中遺失左耳耳機，已通報服務中心，尋求協尋。",
-   "url": "https://www.threads.com/@iris.yu_u/post/Dg_r3K0Ga-0",
-   "username": "iris.yu_u"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T04:05:58Z",
-   "summary": "首次來台灣旅行，詢問準備事項，以及高鐵票在 Klook 買或到站買較好。",
-   "url": "https://www.threads.com/@murtisr___/post/Dg_tJbVk108",
-   "username": "murtisr___"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T04:49:32Z",
-   "summary": "隔天早上要搭高鐵去台中開會，睡前反覆查車次、寧願提早到附近吃早餐。",
-   "url": "https://www.threads.com/@ryanhowtodoit/post/Dg_yIkoERlj",
-   "username": "ryanhowtodoit"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T04:51:32Z",
-   "summary": "希望台灣高鐵未來除現行 8 輛編成外新增 16 輛編成，並像日本新幹線取不同名稱方便辨識。",
-   "url": "https://www.threads.com/@pikapikachiu123/post/Dg_yXJbEhGO",
-   "username": "pikapikachiu123"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T06:23:25Z",
-   "summary": "計畫逆時針環台旅遊，12/21落地桃園後搭高鐵到嘉義前往阿里山，詢問行程推薦。",
-   "url": "https://www.threads.com/@l7lovestipo/post/Dg_84LSG9xd",
-   "username": "l7lovestipo"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T07:57:41Z",
-   "summary": "詢問上週六、日演唱會結束後，是否有人多到搭不上高鐵。",
-   "url": "https://www.threads.com/@bigshark228/post/DhAHqkfkzT3",
-   "username": "bigshark228"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T08:57:25Z",
-   "summary": "分享照片戲稱高鐵是運鈔車，情緒不確定。",
-   "url": "https://www.threads.com/@thecaroltw/post/DhAOgERk-DT",
-   "username": "thecaroltw"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T09:29:00Z",
-   "summary": "紀錄國二女兒放學後自行轉車、搭高鐵由台中往台北赴五月天演唱會，感嘆孩子獨立。",
-   "url": "https://www.threads.com/@jamie_tsai24/post/DhASHbCFA0o",
-   "username": "jamie_tsai24"
-  },
-  {
-   "label": "稱讚",
-   "posted_at": "2026-12-16T09:49:36Z",
-   "summary": "從台大竹北生醫回家，覺得新竹高鐵站很不錯、吃的很多，但好像桃園高鐵好一點。",
-   "url": "https://www.threads.com/@fan_fangfang/post/DhAUePemHcy",
-   "username": "fan_fangfang"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T10:50:13Z",
-   "summary": "第一次搶連假車票，回程高鐵商務艙與一般座位都搶不到，自由座還一直被系統踢出來。",
-   "url": "https://www.threads.com/@tang_xi1210/post/DhAbaPNk9DH",
-   "username": "tang_xi1210"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T10:55:25Z",
-   "summary": "在板橋高鐵站南下月台12車廂附近遺失一張自由座車票，上車後才發現，詢問是否有人看到。",
-   "url": "https://www.threads.com/@_zy.126_/post/DhAcAXAGFgQ",
-   "username": "_zy.126_"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T13:22:31Z",
-   "summary": "在高鐵站目睹乘客請站務人員幫忙刷票過閘門、事後取回票，覺得畫面奇葩。",
-   "url": "https://www.threads.com/@pupu._.0125/post/DhAs1s7krDA",
-   "username": "pupu._.0125"
-  },
-  {
-   "label": "詢問求助",
-   "posted_at": "2026-12-16T15:00:54Z",
-   "summary": "從機場第二航廈搭機捷到高鐵桃園站約11:18抵達、要趕11:21高鐵，詢問是否趕得上、該不該先取票。",
-   "url": "https://www.threads.com/@lovepbandj_/post/DhA4GSgoJzF",
-   "username": "lovepbandj_"
-  },
-  {
-   "label": "中性分享",
-   "posted_at": "2026-12-16T15:49:26Z",
-   "summary": "搭高鐵從雲林站到嘉義站送盆栽，分享騎車到站、對號座靠窗與轉乘快捷公車的順利行程。",
-   "url": "https://www.threads.com/@yichen5462/post/DhA9pwJEosp",
-   "username": "yichen5462"
-  },
-  {
-   "label": "抱怨",
-   "posted_at": "2026-12-16T15:56:53Z",
-   "summary": "從南港搭高鐵回桃園卻搭上末班直達台南左營車、錯過板橋下車，自嘲囧了。",
-   "url": "https://www.threads.com/@leowongchi1113/post/DhA-gX_k6Pz",
-   "username": "leowongchi1113"
-  },
   {
    "label": "中性分享",
    "posted_at": "2026-12-16T16:44:40Z",
@@ -655,6 +403,13 @@
    "username": "sherry.loves.muse"
   },
   {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T04:38:08Z",
+   "summary": "搭高鐵買了兩個座位，其中一個被路人佔坐，出示車票後對方才默默離開。",
+   "url": "https://www.threads.com/@mbti_world_ouo/post/DhE6ayVAckE",
+   "username": "mbti_world_ouo"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-18T04:50:25Z",
    "summary": "分享大一、大二搭高鐵轉公車回沙鹿需兩小時，現在改搭自強號較方便。",
@@ -719,6 +474,13 @@
    "username": "wata80001"
   },
   {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T09:20:37Z",
+   "summary": "質疑南港站自由座先在站外排隊管制，認為本來不會滿卻造成大排長龍。",
+   "url": "https://www.threads.com/@dabao5578/post/DhFav0mFIC2",
+   "username": "dabao5578"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-18T10:09:02Z",
    "summary": "分享週五晚間板橋高鐵站自由座分流，感覺人潮有被疏散。",
@@ -740,11 +502,32 @@
    "username": "thunder.0320"
   },
   {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T10:45:40Z",
+   "summary": "在南港站自由座排隊人龍繞行久候，班次開走，去桃園只能改搭隔兩班車。",
+   "url": "https://www.threads.com/@vicky_y_lan/post/DhFkevvEpTs",
+   "username": "vicky_y_lan"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T10:47:15Z",
+   "summary": "認為南港站人潮未達需管制程度，質疑自由座排隊管制一體適用，建議依各站人流彈性調整。",
+   "url": "https://www.threads.com/@suicheng.wang.7/post/DhFkqRJk9HH",
+   "username": "suicheng.wang.7"
+  },
+  {
    "label": "中性分享",
    "posted_at": "2026-12-18T10:56:39Z",
    "summary": "分享目前高鐵第三車廂自由座很空，提醒後面車廂等待的乘客可以前往。",
    "url": "https://www.threads.com/@qinscovery/post/DhFlvIok0-D",
    "username": "qinscovery"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T11:26:29Z",
+   "summary": "抱怨竹北高鐵停車場狀況，質疑是否已放棄管理。",
+   "url": "https://www.threads.com/@battle999/post/DhFpJrwk7CM",
+   "username": "battle999"
   },
   {
    "label": "詢問求助",
@@ -773,6 +556,69 @@
    "summary": "從日月潭經高鐵台中站搭車回台北途中遺失 AirPods 充電盒，徵求撿到的人聯絡。",
    "url": "https://www.threads.com/@broccolluna/post/DhFy-4rmF2M",
    "username": "broccolluna"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-18T14:03:51Z",
+   "summary": "因點數未用完發現高鐵商城卡娜商品五折，稱讚價格佛心並已大量購買。",
+   "url": "https://www.threads.com/@a90666/post/DhF7KRrEY0-",
+   "username": "a90666"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-18T15:48:07Z",
+   "summary": "返台班機晚到已無高鐵可搭，徵求桃園機場第一航廈往新竹地區的 Uber 共乘者。",
+   "url": "https://www.threads.com/@carloshsu0512/post/DhGHF6jEimO",
+   "username": "carloshsu0512"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-18T16:48:30Z",
+   "summary": "發現 Klook 台灣高鐵票沒有買一送一優惠，感到失望。",
+   "url": "https://www.threads.com/@clinggg333/post/DhGOAMgmASN",
+   "username": "clinggg333"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-18T16:58:28Z",
+   "summary": "手機遺失在台中高鐵站排班計程車上，已聯絡客服與報警協尋，並將請高鐵調閱上車監視器。",
+   "url": "https://www.threads.com/@kawaieve/post/DhGPJMLkv1u",
+   "username": "kawaieve"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-18T23:24:51Z",
+   "summary": "第一次一個人包下一整卡高鐵車廂，享受片刻寧靜。",
+   "url": "https://www.threads.com/@ericcpm/post/DhG7XH4EhGk",
+   "username": "ericcpm"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-19T00:05:45Z",
+   "summary": "觀察自由座孕婦誤坐對號座，稱讚乘務員溫柔堅定請其移動或加錢。",
+   "url": "https://www.threads.com/@lulu820219/post/DhHACpiAUlw",
+   "username": "lulu820219"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-19T00:08:09Z",
+   "summary": "藍色背包遺失後經雲林、左營、台中站人員協助找回，感謝高鐵人員溫暖服務，雖抱怨智慧客服系統難用。",
+   "url": "https://www.threads.com/@william456n/post/DhHAUKUk8JQ",
+   "username": "william456n"
+  },
+  {
+   "label": "中性分享",
+   "posted_at": "2026-12-19T00:30:11Z",
+   "summary": "分享12至18歲寒假高鐵少年優惠12/21開賣、指定車次最低5折及訂位注意事項。",
+   "url": "https://www.threads.com/@saving_lab_tw/post/DhHC0qOkzLi",
+   "username": "saving_lab_tw"
+  },
+  {
+   "label": "抱怨",
+   "posted_at": "2026-12-19T00:43:00Z",
+   "summary": "感嘆現在高鐵沒預訂不一定搭得到、搭乘人數越來越多但優惠越來越少。",
+   "url": "https://www.threads.com/@kiki3428/post/DhHETkEHwiV",
+   "username": "kiki3428"
   }
  ]
 }
