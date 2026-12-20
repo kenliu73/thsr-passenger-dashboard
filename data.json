@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 13:00",
+ "updated_at": "2026-12-20 15:00",
  "posts": [
   {
    "label": "抱怨",
@@ -418,6 +418,13 @@
   },
   {
    "label": "詢問求助",
+   "posted_at": "2026-12-19T07:05:27Z",
+   "summary": "搭高鐵南下參加醫學會議，發現中間 B 座比左右兩邊寬，詢問是否有人也是今天才知道。",
+   "url": "https://www.threads.com/@dr.skin.hank/post/DhHwEscmN-b",
+   "username": "dr.skin.hank"
+  },
+  {
+   "label": "詢問求助",
    "posted_at": "2026-12-19T07:37:28Z",
    "summary": "表示自己15:40搭高鐵到南港，詢問是否來得及17:00搖滾區進場，並找同時間到站者一起拼車。",
    "url": "https://www.threads.com/@sen_sen_918/post/DhHzvKeEfAT",
@@ -618,6 +625,27 @@
    "summary": "回顧上月搭高鐵到台北遊玩，覺得捷運與高鐵方便、很快到家。",
    "url": "https://www.threads.com/@lusuyulu/post/DhKHKaXn6eI",
    "username": "lusuyulu"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-20T06:46:57Z",
+   "summary": "獨自坐在田中往左營的高鐵上，詢問有沒有人要陪他。",
+   "url": "https://www.threads.com/@fiit.erii/post/DhKSaKFkgK9",
+   "username": "fiit.erii"
+  },
+  {
+   "label": "詢問求助",
+   "posted_at": "2026-12-20T06:54:54Z",
+   "summary": "詢問高雄巨蛋演唱會結束後，是否來得及搭 22:55 高鐵回台中。",
+   "url": "https://www.threads.com/@limerencecandle/post/DhKTqSaIAWX",
+   "username": "limerencecandle"
+  },
+  {
+   "label": "稱讚",
+   "posted_at": "2026-12-20T06:55:54Z",
+   "summary": "上高鐵後看到保全宣導大型行李區限放 26 吋以上行李，雖仍有人亂放，仍稱讚高鐵有進步。",
+   "url": "https://www.threads.com/@chen40118111/post/DhKTxm2EktC",
+   "username": "chen40118111"
   }
  ]
 }
